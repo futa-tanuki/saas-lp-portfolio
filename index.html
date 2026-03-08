@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MailService - 確実に届く、がつながる。</title>
+    <meta name="description" content="高い到達率と使いやすさを兼ね備えた、SaaS型メール配信サービス。">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <img src="assets/logo.svg" alt="MailService Logo" width="160" height="40">
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#features" class="nav__link">機能</a></li>
+                    <li class="nav__item"><a href="#pricing" class="nav__link">料金</a></li>
+                    <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+                    <li class="nav__item nav__item--cta"><a href="#contact" class="btn btn--primary">お問い合わせ</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+                <span class="hamburger__bar"></span>
+                <span class="hamburger__bar"></span>
+                <span class="hamburger__bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">確実に届く、<br>未来へつながる。</h1>
+                    <p class="hero__description">
+                        MailServiceは、99.9%の到達率を誇るクラウド型メール配信プラットフォームです。<br>
+                        マーケティングオートメーションからトランザクションメールまで、あらゆるニーズに応えます。
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary btn--lg">無料で始める</a>
+                        <a href="#features" class="btn btn--secondary btn--lg">詳しく見る</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="assets/hero-image.svg" alt="MailServiceのイメージイラスト" width="600" height="450">
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features section">
+            <div class="container">
+                <h2 class="section__title">MailServiceが選ばれる理由</h2>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🚀</div>
+                        <h3 class="feature-card__title">圧倒的な到達率</h3>
+                        <p class="feature-card__text">
+                            独自の配信アルゴリズムにより、迷惑メールフォルダへの振り分けを最小限に抑えます。
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">📊</div>
+                        <h3 class="feature-card__title">詳細な分析レポート</h3>
+                        <p class="feature-card__text">
+                            開封率、クリック率、配信エラーなどをリアルタイムで可視化。改善のヒントを提供します。
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🛡️</div>
+                        <h3 class="feature-card__title">万全のセキュリティ</h3>
+                        <p class="feature-card__text">
+                            DKIM、SPF、DMARCに標準対応。大切な顧客データを安全に守ります。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__content">
+                <p class="copyright">&copy; 2026 MailService Inc. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+<svg width="200" height="50" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon -->
+  <rect x="5" y="10" width="40" height="30" fill="#1A73E8" rx="5"/>
+  <path d="M5 10 L25 25 L45 10" stroke="white" stroke-width="3" fill="none"/>
+  <!-- Text -->
+  <text x="55" y="32" font-family="Noto Sans JP, sans-serif" font-size="24" font-weight="bold" fill="#202124">MailService</text>
+</svg>
